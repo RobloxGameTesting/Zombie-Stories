@@ -1,0 +1,7 @@
+return {
+	Name = "Patch v3.0.1",
+	Version = "3.0.1",
+	Type = "Patch",
+	DateTime = DateTime.fromUniversalTime(2025, 8, 20),
+	Content = "**08/09/2025**\n\n# v3.0.1 - Minor Bug Fixes\n*Patch Update*\n\n## **Quick Additions**\n+ Added ENF95-HCAP pistol (Support)\n+ Added PSB-45MW pistol (Sniper)\n+ Added TTI-2011 pistol (Assault)\n+ Added Shingen-Saka AS VAL\n+ Added Pencil melee\n+ Added Vampire Vityaz remodel\n+ Added 3 new rooms to Oblivion\n\n\n## 🐛 **Bug Fixes**\n- Fixed Outfits. We rewrote the entire system to be more reliable and less prone to bugs. Use Outfit Hats will now only add your outfit hats and other outfit parts, not your outfit clothing. Force Outfit will set your clothing to use your outfit clothing. Neither selected will use your Roblox avatar.\n- Fixed Most Rounds in leaderboards saving the round your on when it ends vs. how many rounds you actually completed.\n- Fixed free crates not showing up in the shop. Don't worry, they were still being given, they just weren't showing up.\n- Fixed accidentally clicking buttons underneath certain UI in the shop when prompt UI was open.\n- Fixed revives not showing correct amount in Shop.\n- Fixed servers not being in sync for showing and choosing Featured Items in shop.\n- Fixed XxiiOmq_TrueHyperGameiiXX outfit not showing on players character.\n- Fixed arcade levels leaderboard\n- Fixed downs being 3 on Nightmare, instead of 2 like on Hard\n- Changed the alert sound in Oblivion\n- Changed arcade server browser to always allow players to start new servers.\n",
+}

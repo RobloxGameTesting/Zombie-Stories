@@ -1,0 +1,7 @@
+return {
+	Name = "Minor 3.6.0",
+	Version = "3.6.0",
+	Type = "Minor",
+	DateTime = DateTime.fromUniversalTime(2025, 12, 28),
+	Content = "**12/28/2025**\n\n# v3.6.0\n*Minor Update*\n\n## Christmas 2025 Update 🎄\n\n### Reworked Survival mode in Arcade\n\n![thumb|500x300, 150%](rbxassetid://112965062498738)\n\nWe've completely reworked Survival mode in Arcade! \n\nInstead of endless waves, Survival now has a total of 20 waves with increasing difficulty.\n\nWe've also added...\n\n#### Skill Paths\nAt the start of the game, players can now choose between 3 different Skill Paths that provide unique perks and abilities throughout the match after every round.\n\nAs you progress through the rounds, Skill Paths will start to have consequences, so choose wisely!\n\n\n#### New limited-time Snowman Boss\nAt round 20, players will face off against the new Snowman Boss! Challenge your skills and teamwork to defeat this frosty foe.\n\n\n### New Christmas 2025 Event\n\nWe've added a new Desolate Gaze limited bundle, 2 featured limited event items, and 4 challenge rewards.\n\nTo earn the challenge rewards, you must play Arcade Survival on Boat House Winter or Wild Holiday.\n\nSee more in the \"Event\" button page!\n\n🕒 Ends January 31st at 3:00 PM EST\n\n\n### Gift Drops\n\nDuring the Christmas 2025 event, players have a chance to receive Gift Drops after killing zombies in any Story or Arcade. These gifts contain random items such as zbucks and crates.  \n\n---\n\nHappy Holidays!\n-- ZS Dev Team\n",
+}

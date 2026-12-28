@@ -1,0 +1,1 @@
+return table.freeze({ AutoLaunch = true, Replay = true, RewardCrate = "Primary" })

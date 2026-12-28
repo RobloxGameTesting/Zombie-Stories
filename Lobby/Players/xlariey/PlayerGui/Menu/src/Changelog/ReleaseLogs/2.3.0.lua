@@ -1,0 +1,7 @@
+return {
+	Name = "Minor v2.3.0",
+	Version = "2.3.0",
+	Type = "Minor",
+	DateTime = DateTime.fromUniversalTime(2024, 9, 22),
+	Content = "**9/22/2024**\n\n# v2.3.0 - More Z$ Update!\n\n## Earning Z$ has been increased\n\nStory completion Z$ rewards has been changed to the following:\nEasy: Z$30 -> **Z$50**\nMedium: Z$50 -> **Z$100**\nHard: Z$100 -> **Z$150**\nNightmare: Z$150 -> **Z$200**\n\nReceive a bonus **Z$30** when playing with at least one friend.\n\nAdded earning Z$ from XP.\nYou now earn _Z$1 per 100 XP_ at the end of every chapter.\n\nAnd we added back XP gain from using Medkit and Ammo Box abilities! \nGain _100 XP_ every time another player uses your **Medkit** or **Ammo Box**.\n\n(Max Z$500 per chapter completion)\n\n---\n\n## New Fade Set Gamepass\n\nSupport the development of the game and future updates!\n\n![fadeset|180x100, 150%](rbxassetid://118275562756952)\n\n_R$699_\n\nItems included: \n-Fade GM6 [SNIPER]\n-Fade M1014 [MEDIC, SUPPORT]\n-Fade G17 [ALL CLASSES]\n-Fade M9 Bayonet [ALL CLASSES]\n-Fade Hatchet [ALL CLASSES]\n-2,000 Z$\n\nCan be purchased in the Shop or on the games' page on Roblox.\n\n---\n\nThis was just a small update that we hope helps make up for the games lack of replayability and makes you feel more rewarded for playing. We are working to improve this in future updates.\n\nNow back to fixing bugs...\n\nEnjoy :)\n",
+}

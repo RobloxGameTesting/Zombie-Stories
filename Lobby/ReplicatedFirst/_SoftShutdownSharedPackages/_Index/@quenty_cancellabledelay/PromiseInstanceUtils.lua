@@ -1,0 +1,28 @@
+local loaded = require(script.Parent.loader).load(script)
+
+local Promise = loaded("Promise")
+local Maid = loaded("Maid")
+
+local PromiseInstanceUtils = {}
+
+function PromiseInstanceUtils.promiseRemoved(instance)
+	assert(instance:IsDescendantOf(game))
+
+	local maid = Maid.new()
+
+	local promise = Promise.new()
+
+	maid:GiveTask(instance.AncestryChanged:Connect(function(_, parent)
+		if not parent then
+			promise:Resolve()
+		end
+	end))
+
+	promise:Finally(function()
+		maid:DoCleaning()
+	end)
+
+	return promise
+end
+
+return PromiseInstanceUtils

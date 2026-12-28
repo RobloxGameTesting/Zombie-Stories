@@ -1,0 +1,1 @@
+return table.freeze({ TeleportCard = true, ColdJoinCover = false })

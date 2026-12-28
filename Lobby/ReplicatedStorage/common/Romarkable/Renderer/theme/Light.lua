@@ -1,0 +1,35 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Value = require(ReplicatedStorage.common:FindFirstChild("Fusion", true)).Value
+
+return {
+	mainBackground = Value(Color3.fromRGB(218, 225, 240)),
+	lightBackground = Value(Color3.fromRGB(255, 255, 255)),
+	darkBackground = Value(Color3.fromRGB(211, 215, 224)),
+
+	brightText = Value(Color3.fromRGB(1, 1, 1)),
+	mainText = Value(Color3.fromRGB(20, 20, 25)),
+	subText = Value(Color3.fromRGB(122, 122, 122)),
+
+	button = Value(Color3.fromRGB(186, 192, 199)),
+	buttonText = Value(Color3.fromRGB(10, 10, 10)),
+
+	accent = Value(Color3.fromRGB(0, 107, 157)),
+	accentText = Value(Color3.new(1, 1, 1)),
+
+	positive = Value(Color3.fromRGB(194, 67, 8)),
+	negative = Value(Color3.fromRGB(37, 16, 231)),
+	warning = Value(Color3.fromRGB(177, 82, 15)),
+	error = Value(Color3.fromRGB(194, 34, 34)),
+	dark = Value(Color3.fromRGB(195, 201, 214)),
+	light = Value(Color3.fromRGB(157, 161, 163)),
+
+	scriptBackground = Value(Color3.fromRGB(237, 237, 237)),
+	scriptText = Value(Color3.fromRGB(37, 38, 43)),
+	scriptKeyword = Value(Color3.fromRGB(164, 46, 162)),
+	scriptBuiltin = Value(Color3.fromRGB(50, 103, 218)),
+	scriptNumber = Value(Color3.fromRGB(226, 88, 78)),
+	scriptOperator = Value(Color3.fromRGB(138, 116, 44)),
+	scriptString = Value(Color3.fromRGB(70, 173, 70)),
+	scriptComment = Value(Color3.fromRGB(133, 133, 155)),
+	scriptCustom = Value(Color3.fromRGB(69, 39, 138)),
+}

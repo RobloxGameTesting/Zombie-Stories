@@ -1,0 +1,7 @@
+return {
+	Name = "Minor v3.8.0",
+	Version = "3.8.0",
+	Type = "Minor",
+	DateTime = DateTime.fromUniversalTime(2026, 7, 16),
+	Content = "**7/16/2026**\n\n# v3.8.0\n*Minor Update*\n\n## WORLD CUP UPDATE ⚽\n\n### New World Cup Lootbox\n\nThe limited-time World Cup Lootbox is now available in the Shop!\n\nEach lootbox contains a World Cup-themed weapon skin. A timer in the Shop shows how long the lootbox will remain available.\n\nWe've also added new team-themed skins from around the world, including France, Morocco, Norway, Switzerland, Argentina, Spain, Belgium, and England.\n\n---\n\n## NEW WEAPONS & COSMETICS\n\n• Added the **Peacemaker** sidearm.\n• The **Nighthaven AR-45** is now unlocked at Medic level 75.\n• Updated the Nighthaven AR-45 and its conversion attachments.\n• Added new Cyberpunk-themed cosmetics, including DSTOPIA and NekoDrive skins.\n\n### Limited Liberator Bundle\n\nThe limited **Liberator Nighthaven AR-45** premium skin bundle includes the tradeable skin and 2,000 Z$.\n\n---\n\n## STORY & GAMEPLAY FIXES\n\n• Reduced the chance of softlocks in Extraction Chapter 4 and Oblivion.\n• Improved story completion reward saving.\n• Improved weapon hit registration.\n• Weapon damage-falloff previews now better match damage dealt in combat.\n\n---\n\nThanks for playing Zombie Stories!\n",
+}

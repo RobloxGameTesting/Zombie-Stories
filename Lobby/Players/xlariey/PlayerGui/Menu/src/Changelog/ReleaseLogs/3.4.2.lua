@@ -1,0 +1,7 @@
+return {
+	Name = "Patch v3.4.2",
+	Version = "3.4.2",
+	Type = "Patch",
+	DateTime = DateTime.fromUniversalTime(2025, 11, 15),
+	Content = "**11/15/2025**\n\n# v3.4.2\n*Patch Update*\n\n---\n\n## Balances\n    - Hammer\n        - Reduced Max Zombies Hit by 1\n        - Stamina Consumed per Swing 8 > 12\n## Bug Fixes \n\n### General\n    - Fixed lag spikes on killing large crowds of zombies. (This took a considerable amount of time to diagnose and fix, apologizes for the delay.)\n    - Fixed Sharps Mod & Auric Grace dropping hitreg after reloading  \n    - Fixed machete dropping melee hitreg after a heavy swing \n\n### Dead Ahead\n    - Reworked boss wave sequence, wave count is now mostly fixed, enemy scaling only affects zombies spawned per wave instead of increasing waves\n\n### Contamination\n    - Fixed hallway collapse not teleporting players \n    - Witch now instakills and has startle noise\n    - Boss fight now teleports players back into the arena if they are outside the boss room\n###  Zombie Tower\n    - Updated `????`\n    - Fixed Spectate not working properly\n    - Fixed instances where floor ends early before zombies can spawn\n    \n### Oblivion\n    - Fixed Tainted Mastermind not getting shield when exiting/enter the arena\n    - Rooms reduced from 100 > 50 (subject to change)\n\n    Not too many things to add on for this update, We are currently occupied with working on next week's update for the new event.\n\n    ![thumb|500x250, 150%](rbxassetid://109796989073395)\n\n\n",
+}
